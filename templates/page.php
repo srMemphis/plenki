@@ -96,7 +96,7 @@
                                         <span class="compare-tag compare-tag-before">До</span>
                                         <span class="compare-tag compare-tag-after">После</span>
                                         <button class="compare-handle" type="button" role="slider" aria-label="Разделитель до/после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-                                            <span aria-hidden="true">⤡</span>
+                                            <svg class="compare-handle-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5"/></svg>
                                         </button>
                                     </figure>
                                 <?php endforeach; ?>
@@ -114,7 +114,7 @@
                                         <span class="compare-tag compare-tag-before">До</span>
                                         <span class="compare-tag compare-tag-after">После</span>
                                         <button class="compare-handle" type="button" role="slider" aria-label="Разделитель до/после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-                                            <span aria-hidden="true">⤡</span>
+                                            <svg class="compare-handle-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5"/></svg>
                                         </button>
                                     </figure>
                                 <?php endfor; ?>

@@ -99,7 +99,9 @@ h1 em { color: #d7bd94; font-style: normal; }
 .compare-placeholder .compare-after { align-items: flex-end; justify-content: flex-end; color: #8f7650; background: repeating-linear-gradient(135deg, #efe6d6 0 14px, #f6f0e5 14px 28px); }
 .compare-line { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .compare-line line { stroke: #fff; stroke-width: 3; filter: drop-shadow(0 0 2px rgba(0,0,0,.45)); }
-.compare-handle { position: absolute; left: calc(var(--c) * .5%); top: calc(var(--c) * .5%); display: grid; width: 44px; height: 44px; place-items: center; padding: 0; color: var(--ink); background: #fff; border: 0; border-radius: 50%; box-shadow: 0 4px 16px rgba(0,0,0,.3); font-size: 20px; transform: translate(-50%, -50%); cursor: grab; touch-action: none; }
+.compare-handle { position: absolute; left: calc(var(--c) * .5%); top: calc(var(--c) * .5%); display: grid; width: 44px; height: 44px; place-items: center; padding: 0; color: var(--ink); background: #fff; border: 0; border-radius: 50%; box-shadow: 0 4px 16px rgba(0,0,0,.3); transform: translate(-50%, -50%); cursor: grab; touch-action: none; }
+/* Стрелки вдоль направления движения ручки: из левого верхнего угла в правый нижний */
+.compare-handle-icon { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; transform: rotate(45deg); pointer-events: none; }
 .compare-handle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .compare-tag { position: absolute; padding: 5px 9px; color: #fff; background: rgba(23,33,43,.72); border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; pointer-events: none; }
 .compare-tag-before { top: 12px; left: 12px; }

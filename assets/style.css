@@ -6,7 +6,14 @@
     --line: #e4e8e4;
     --accent: #c5a36d;
     --accent-dark: #9c7947;
-    --accent-soft: #eee5d7;
+    /* Кнопки: один оттенок для всех основных, светлый — для второстепенных («Все работы») */
+    --btn: #dfc79f;
+    --btn-hover: #eed9b7;
+    --btn-press: #c9ad7f;
+    --btn-soft: #eee5d7;
+    --btn-soft-hover: #f3eadc;
+    --btn-soft-press: #ead9bb;
+    --btn-soft-border: #e3d5bd;
     --dark: #17212b;
     --dark-2: #202d38;
     --shadow: 0 14px 38px rgba(23, 33, 43, .08);
@@ -36,11 +43,11 @@ button { font: inherit; }
 .brand-copy strong { font-size: 18px; letter-spacing: .02em; }
 .brand-copy small { color: #aeb8bf; font-size: 11px; letter-spacing: .04em; }
 .header-contacts { display: flex; align-items: center; gap: 26px; }
-.call-button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px; color: var(--ink); background: #dfc79f; border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: 700; white-space: nowrap; transition: background .2s, transform .2s; }
-.call-button:hover { background: #eed9b7; transform: translateY(-1px); }
+.call-button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px; color: var(--ink); background: var(--btn); border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: 700; white-space: nowrap; transition: background .2s, transform .2s; }
+.call-button:hover { background: var(--btn-hover); transform: translateY(-1px); }
 .call-icon { width: 16px; height: 16px; flex: 0 0 16px; fill: currentColor; }
-.max-button { display: inline-flex; align-items: center; gap: 9px; min-height: 42px; padding: 0 16px; color: var(--ink); background: #e8d6b7; border-radius: 8px; text-decoration: none; font-size: 12px; font-weight: 700; transition: background .2s, transform .2s; }
-.max-button:hover { background: #f1e3cc; transform: translateY(-1px); }
+.max-button { display: inline-flex; align-items: center; gap: 9px; min-height: 42px; padding: 0 16px; color: var(--ink); background: var(--btn); border-radius: 8px; text-decoration: none; font-size: 12px; font-weight: 700; transition: background .2s, transform .2s; }
+.max-button:hover { background: var(--btn-hover); transform: translateY(-1px); }
 .max-symbol { width: 20px; height: 20px; display: block; flex: 0 0 auto; object-fit: cover; border-radius: 6px; }
 
 /* ---------- Виньетки у краёв прокрутки ----------
@@ -59,7 +66,7 @@ button { font: inherit; }
 .gallery-nav-inner::-webkit-scrollbar { display: none; }
 .nav-link { flex: 0 0 auto; padding: 9px 15px; color: #eef2f4; border-radius: 6px; text-decoration: none; font-size: 16px; font-weight: 600; letter-spacing: .01em; white-space: nowrap; transition: background .2s, color .2s; }
 .nav-link:hover { color: #fff; background: rgba(255,255,255,.07); }
-.nav-link.is-active { color: var(--ink); background: #dfc79f; }
+.nav-link.is-active { color: var(--ink); background: var(--btn); }
 
 /* ---------- Визитка ---------- */
 .hero { overflow: hidden; color: #fff; background: radial-gradient(ellipse at 76% 32%, rgba(84,105,117,.3), transparent 34%), linear-gradient(115deg, #17212b 0%, #202e39 100%); }
@@ -72,8 +79,8 @@ h1 { max-width: 630px; margin: -6px 0 0; font-size: clamp(34px, 4.4vw, 52px); li
 h1 em { color: #d7bd94; font-style: normal; }
 .hero-description { max-width: 540px; margin: 28px 0; padding-left: 16px; color: #eef2f4; border-left: 3px solid var(--accent); font-size: 19px; font-weight: 500; line-height: 1.6; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
-.primary-button { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; gap: 16px; padding: 0 20px; color: var(--ink); background: #dfc79f; border-radius: 7px; text-decoration: none; font-size: 15px; font-weight: 700; transition: transform .2s, background .2s; }
-.primary-button:hover { background: #eed9b7; transform: translateY(-2px); }
+.primary-button { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; gap: 16px; padding: 0 20px; color: var(--ink); background: var(--btn); border-radius: 7px; text-decoration: none; font-size: 15px; font-weight: 700; transition: transform .2s, background .2s; }
+.primary-button:hover { background: var(--btn-hover); transform: translateY(-2px); }
 .hero-photo { grid-area: photo; position: relative; justify-self: end; align-self: start; width: min(100%, 420px); aspect-ratio: 4 / 5; }
 .hero-photo img, .hero-photo-placeholder { width: 100%; height: 100%; display: block; object-fit: cover; border: 1px solid rgba(231,221,202,.4); border-radius: 14px; box-shadow: 0 28px 65px rgba(0,0,0,.3); }
 .hero-photo-placeholder { display: grid; place-items: center; color: #8697a1; background: rgba(255,255,255,.05); font-size: 28px; letter-spacing: .2em; }
@@ -118,8 +125,8 @@ h1 em { color: #d7bd94; font-style: normal; }
 .compare-tag-after { right: 12px; bottom: 12px; background: rgba(156,121,71,.88); }
 
 /* Кнопка разворота */
-.more-toggle { display: flex; align-items: center; gap: 10px; margin: 18px 0 0 auto; padding: 9px 12px 9px 15px; color: var(--ink); background: var(--accent-soft); border: 1px solid #e3d5bd; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; transition: background .2s; }
-.more-toggle:hover { background: #f3eadc; }
+.more-toggle { display: flex; align-items: center; gap: 10px; margin: 18px 0 0 auto; padding: 9px 12px 9px 15px; color: var(--ink); background: var(--btn-soft); border: 1px solid var(--btn-soft-border); border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; transition: background .2s; }
+.more-toggle:hover { background: var(--btn-soft-hover); }
 .more-icon { display: block; flex: 0 0 22px; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 34; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s; }
 .more-toggle[aria-expanded="true"] .more-icon { transform: rotate(180deg); }
 /* Развёрнутая галерея: «Свернуть» прилипает к низу экрана (над футером) на том же месте, где была «Все работы» */
@@ -163,8 +170,8 @@ body { padding-bottom: var(--footer-h); }
 .footer-contacts { display: flex; align-items: center; gap: 14px; min-width: 0; }
 .footer-call, .footer-max { min-height: 36px; padding: 0 12px; }
 .footer-call { font-size: 14px; }
-.footer-top { display: grid; flex: 0 0 38px; width: 38px; height: 38px; place-items: center; color: var(--ink); background: #e4d0ad; border: 0; border-radius: 50%; font-size: 18px; cursor: pointer; transition: background .2s, transform .2s; }
-.footer-top:hover { background: #f1e3cc; transform: translateY(-1px); }
+.footer-top { display: grid; flex: 0 0 38px; width: 38px; height: 38px; place-items: center; color: var(--ink); background: var(--btn); border: 0; border-radius: 50%; font-size: 18px; cursor: pointer; transition: background .2s, transform .2s; }
+.footer-top:hover { background: var(--btn-hover); transform: translateY(-1px); }
 
 /* ---------- Просмотр фото (лайтбокс) ---------- */
 .lb { position: fixed; inset: 0; z-index: 100; display: grid; grid-template-rows: auto minmax(0, 1fr) auto auto; overflow: hidden; color: #fff; background: #0d1318; opacity: 0; transition: opacity .25s; user-select: none; -webkit-user-select: none; }
@@ -268,10 +275,10 @@ body { padding-bottom: var(--footer-h); }
 /* ---------- Нажатие на кнопки ---------- */
 .call-button, .max-button, .primary-button, .more-toggle, .footer-top, .strip-arrow, .lb-btn, .nav-link { -webkit-tap-highlight-color: transparent; }
 .call-button:active, .max-button:active, .primary-button:active, .footer-top:active {
-    background: #c9ad7f; transform: translateY(1px) scale(.97); box-shadow: inset 0 2px 6px rgba(15,24,31,.28); transition-duration: .05s;
+    background: var(--btn-press); transform: translateY(1px) scale(.97); box-shadow: inset 0 2px 6px rgba(15,24,31,.28); transition-duration: .05s;
 }
-.more-toggle:active { background: #ead9bb; transform: scale(.97); box-shadow: inset 0 2px 6px rgba(15,24,31,.18); transition-duration: .05s; }
-.strip-arrow:active { transform: translateY(-50%) scale(.9); background: #e8d6b7; }
+.more-toggle:active { background: var(--btn-soft-press); transform: scale(.97); box-shadow: inset 0 2px 6px rgba(15,24,31,.18); transition-duration: .05s; }
+.strip-arrow:active { transform: translateY(-50%) scale(.9); background: var(--btn-hover); }
 .lb-btn:active { background: rgba(255,255,255,.18); transform: scale(.94); }
 .nav-link:active { background: rgba(255,255,255,.16); transform: scale(.97); }
-.compare-handle:active { transform: translate(-50%, -50%) scale(.92); background: #f1e3cc; }
+.compare-handle:active { transform: translate(-50%, -50%) scale(.92); background: var(--btn-hover); }

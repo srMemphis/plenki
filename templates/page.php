@@ -132,7 +132,7 @@
                                             <small><?= count($object['photos']) ?> <?= plural(count($object['photos']), 'фото', 'фото', 'фото') ?></small>
                                         </div>
                                         <div class="object-strip-wrap">
-                                            <button class="strip-arrow strip-prev" type="button" aria-label="Прокрутить влево">‹</button>
+                                            <button class="strip-arrow strip-prev" type="button" aria-label="Прокрутить влево"><svg class="strip-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
                                             <div class="object-strip">
                                                 <?php foreach ($object['photos'] as $photo): ?>
                                                     <a class="strip-photo" href="<?= e($photo['url']) ?>" data-view="<?= e($photo['view']) ?>" data-width="<?= (int)$photo['width'] ?>" target="_blank" rel="noopener" title="<?= e($photo['caption']) ?>">
@@ -141,7 +141,7 @@
                                                     </a>
                                                 <?php endforeach; ?>
                                             </div>
-                                            <button class="strip-arrow strip-next" type="button" aria-label="Прокрутить вправо">›</button>
+                                            <button class="strip-arrow strip-next" type="button" aria-label="Прокрутить вправо"><svg class="strip-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
                                         </div>
                                         <?php if ($object['description'] !== ''): ?>
                                             <div class="object-description"><?= descriptionHtml($object['description']) ?></div>

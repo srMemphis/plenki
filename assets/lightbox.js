@@ -53,6 +53,7 @@
     const counter = $('.lb-counter');
     const caption = $('.lb-caption');
     const thumbs = $('.lb-thumbs');
+    if (window.scrollFade) window.scrollFade(thumbs);
     const progress = $('.lb-progress');
 
     let items = [];

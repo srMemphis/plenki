@@ -4,6 +4,27 @@
     // Без этого Safari на iPhone не показывает стиль :active при нажатии на кнопки.
     document.addEventListener('touchstart', () => {}, { passive: true });
 
+    /* ---------- Виньетки у краёв горизонтальной прокрутки ----------
+     * Край блока растворяется, если за ним спрятан контент.
+     * Классы has-more-start / has-more-end включают виньетку слева / справа (стили — .scroll-fade).
+     * Функция доступна и просмотрщику фото (lightbox.js) для ленты миниатюр.
+     */
+    window.scrollFade = (el) => {
+        el.classList.add('scroll-fade');
+        const update = () => {
+            const max = el.scrollWidth - el.clientWidth;
+            el.classList.toggle('has-more-start', el.scrollLeft > 2);
+            el.classList.toggle('has-more-end', el.scrollLeft < max - 2);
+        };
+        el.addEventListener('scroll', update, { passive: true });
+        // Размер блока меняется при повороте экрана и открытии просмотрщика, содержимое — при загрузке фото и смене миниатюр.
+        new ResizeObserver(update).observe(el);
+        new MutationObserver(update).observe(el, { childList: true });
+        el.addEventListener('load', update, true);
+        update();
+    };
+    document.querySelectorAll('.gallery-nav-inner, .object-strip').forEach(window.scrollFade);
+
     /* ---------- До/после: диагональный разделитель ----------
      * Линия разделителя: x + y = c (в процентах ширины/высоты блока), c ∈ [0; 200].
      * При c = 100 линия идёт из правого верхнего угла в левый нижний.

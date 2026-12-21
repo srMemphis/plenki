@@ -1,0 +1,15 @@
+# Сгенерированные уменьшенные копии фото (создаются заново автоматически)
+cache/*
+!cache/.htaccess
+
+# Локальные настройки Claude Code
+.claude/
+
+# Служебные файлы ОС
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Фото галереи — контент, заливается на хостинг отдельно (FTP)
+gallery/*
+!gallery/README.txt

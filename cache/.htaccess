@@ -1,0 +1,6 @@
+# Уменьшенные копии фото. Имя файла меняется вместе с оригиналом, поэтому их можно кэшировать надолго.
+# Папку можно удалить целиком — копии создадутся заново.
+Options -Indexes
+<IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

@@ -4,7 +4,7 @@
  * thumb.php?s=sm|md|lg&f=<путь внутри gallery>
  * Если уменьшить не удалось (нет GD, битый файл) — перенаправляет на оригинал.
  */
-require __DIR__ . '/images.php';
+require __DIR__ . '/app/images.php';
 
 function notFound(): never
 {

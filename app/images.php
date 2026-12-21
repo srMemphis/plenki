@@ -8,7 +8,9 @@
  * Папку cache/ можно удалить целиком, она наполнится сама.
  */
 
-const GALLERY_DIR = __DIR__ . '/gallery';
+// Корень сайта (папка с index.php).
+define('SITE_ROOT', dirname(__DIR__));
+const GALLERY_DIR = SITE_ROOT . '/gallery';
 const GALLERY_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif'];
 
 // Длинная сторона копии в пикселях.
@@ -52,7 +54,7 @@ function imageUrl(string $relPath, string $size): string
     if (!imageResizeAvailable()) return galleryUrl($relPath);
     $cached = imageCachePath($relPath, $size);
     if ($cached === null) return galleryUrl($relPath);
-    if (is_file(__DIR__ . '/' . $cached)) return $cached;
+    if (is_file(SITE_ROOT . '/' . $cached)) return $cached;
     return 'thumb.php?' . http_build_query(['s' => $size, 'f' => $relPath, 'v' => basename($cached, '.' . imageCacheExtension())]);
 }
 
